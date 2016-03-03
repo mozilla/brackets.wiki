@@ -1,4 +1,4 @@
-Brackets (bramble) uses [RequireJS' i18n plugin](http://requirejs.org/docs/api.html#i18n) to show localized content. Since strings are translated on [Pontoon](https://pontoon.mozilla.org), they need to be stored in the [`locales/en-US/messages.properties`](https://github.com/mozilla/brackets/blob/master/locales/en-US/editor.properties) file.
+Brackets (bramble) uses [RequireJS' i18n plugin](http://requirejs.org/docs/api.html#i18n) to show localized content. Since strings are translated on [Pontoon](https://pontoon.mozilla.org), they need to be stored in the [`locales/en-US/editor.properties`](https://github.com/mozilla/brackets/blob/master/locales/en-US/editor.properties) file.
 
 # Strings
 ### Brackets core
