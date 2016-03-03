@@ -24,7 +24,7 @@ which will give you access to an object containing key-value pairs (similar to w
 
 ### Running Localized Brackets
 #### Development
-For development, you must run `npm run build` before running `npm start` (_this might change to make it easier_). This will generate `requirejs` compatible strings from the `messages.properties` files. Anytime a new string is added, these steps must be repeated.
+For development, you must run `npm run build` before running `npm start` (_this might change to make it easier_). This will generate `requirejs` compatible strings from the `editor.properties` files. Anytime a new string is added, these steps must be repeated.
 
 #### Production
 If running using the built version of Brackets i.e. `npm run production` (and Thimble is configured to run in a `production` environment), there is no need to run the `localize` npm scripts since they are automatically run with the `grunt` steps. However, any changes made to the `editor.properties` file will require the `npm run production` step to be run again.
